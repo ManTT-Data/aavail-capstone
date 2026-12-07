@@ -1,0 +1,62 @@
+{
+  "country": "all",
+  "evaluation_window": [
+    "2019-08-01",
+    "2019-11-06"
+  ],
+  "n_days_evaluated": 98,
+  "rmse": 64309.44,
+  "mae": 51005.31,
+  "mape_percent": 19.81,
+  "drifted_features": [
+    "previous_70",
+    "previous_year",
+    "recent_views",
+    "recent_streams"
+  ],
+  "retrain_recommended": true,
+  "feature_drift": {
+    "previous_7": {
+      "ks_statistic": 0.2392,
+      "p_value": 0.000105,
+      "drift_alert": false
+    },
+    "previous_14": {
+      "ks_statistic": 0.2375,
+      "p_value": 0.00012,
+      "drift_alert": false
+    },
+    "previous_28": {
+      "ks_statistic": 0.2378,
+      "p_value": 0.000117,
+      "drift_alert": false
+    },
+    "previous_70": {
+      "ks_statistic": 0.3553,
+      "p_value": 0.0,
+      "drift_alert": true
+    },
+    "previous_year": {
+      "ks_statistic": 0.752,
+      "p_value": 0.0,
+      "drift_alert": true
+    },
+    "recent_invoices": {
+      "ks_statistic": 0.169,
+      "p_value": 0.014482,
+      "drift_alert": false
+    },
+    "recent_views": {
+      "ks_statistic": 0.6177,
+      "p_value": 0.0,
+      "drift_alert": true
+    },
+    "recent_streams": {
+      "ks_statistic": 0.4195,
+      "p_value": 0.0,
+      "drift_alert": true
+    }
+  },
+  "csv_report": "d:\\WorkSpace\\aavail-capstone\\reports\\production_monitoring_all.csv",
+  "plot_report": "d:\\WorkSpace\\aavail-capstone\\reports\\production_monitoring.png"
+}

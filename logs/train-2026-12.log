@@ -1,0 +1,12 @@
+unique_id,timestamp,tag,date_range,eval_test,model_version,model_version_note,runtime
+87a24345-8265-4ec1-a186-55d573e1558d,1796625315.8575907,all,2017-11-29:2019-07-01,{'rmse': 29305},0.1,supervised learning model for time-series revenue forecasting,000:00:11
+c8b73431-1304-432a-b844-a0f544fcd11a,1796625321.2817504,eire,2017-11-29:2019-07-01,{'rmse': 1307},0.1,supervised learning model for time-series revenue forecasting,000:00:05
+120871fd-aecd-4dbd-a68b-02900486885a,1796625326.709322,france,2017-11-29:2019-07-01,{'rmse': 422},0.1,supervised learning model for time-series revenue forecasting,000:00:05
+c29d35fc-760f-4069-a775-729ad0a7c987,1796625332.6168556,germany,2017-11-29:2019-07-01,{'rmse': 462},0.1,supervised learning model for time-series revenue forecasting,000:00:05
+33040b16-3f86-42d1-b3cd-498b28f6327e,1796625335.7727377,hong_kong,2018-04-19:2019-07-01,{'rmse': 810},0.1,supervised learning model for time-series revenue forecasting,000:00:03
+0665d5a2-7c51-4315-b9ea-7be6b60acfdc,1796625340.8970547,netherlands,2017-11-30:2019-07-01,{'rmse': 126},0.1,supervised learning model for time-series revenue forecasting,000:00:05
+545fff46-03fb-41cf-8df4-621a5515c025,1796625344.3018262,norway,2017-12-05:2019-07-01,{'rmse': 248},0.1,supervised learning model for time-series revenue forecasting,000:00:03
+f3e47ac4-3a92-4dfb-bd08-90871518c01c,1796625348.8395586,portugal,2017-11-29:2019-07-01,{'rmse': 157},0.1,supervised learning model for time-series revenue forecasting,000:00:04
+c3fb3256-103e-4941-b76f-646d17529488,1796625352.2945733,singapore,2018-04-25:2019-05-28,{'rmse': 1848},0.1,supervised learning model for time-series revenue forecasting,000:00:03
+656e4eaf-f530-4621-bc05-648c0457456a,1796625356.6473818,spain,2017-12-01:2019-07-01,{'rmse': 360},0.1,supervised learning model for time-series revenue forecasting,000:00:04
+c05452fc-f45a-4fb4-b627-c85f56596734,1796625362.546263,united_kingdom,2017-11-29:2019-07-01,{'rmse': 25998},0.1,supervised learning model for time-series revenue forecasting,000:00:05

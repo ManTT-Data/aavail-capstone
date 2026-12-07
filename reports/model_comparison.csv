@@ -1,0 +1,5 @@
+model,cv_rmse_mean,cv_rmse_std,cv_mae_mean,cv_r2_mean
+Extra Trees,129284.33,108318.09,115262.71,-76.9818
+Random Forest,137533.89,105854.64,121509.89,-87.4792
+Gradient Boosting,139752.44,104495.28,123085.15,-85.485
+Ridge Regression,149942.17,109438.73,137620.07,-72.7645

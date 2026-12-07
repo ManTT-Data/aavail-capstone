@@ -1,0 +1,5 @@
+Model,Holdout_RMSE,Holdout_MAE,Holdout_R2
+Extra Trees,23813.1,14950.79,0.9194
+Gradient Boosting,25793.49,17863.24,0.9054
+Random Forest,29305.28,16801.75,0.8779
+Ridge Regression,78339.25,55257.87,0.1276
